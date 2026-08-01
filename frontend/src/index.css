@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0fbff;
+  --color-brand-100: #e3f5fc;
+  --color-brand-200: #acdcee;
+  --color-brand-300: #79bfdc;
+  --color-brand-400: #4ca7ca;
+  --color-brand-500: #2e94b9;
+  --color-brand-600: #267d9d;
+  --color-brand-700: #1f687f;
+  --color-brand-900: #123746;
+
+  --color-surface: #f0fbff;
+  --color-surface-card: #ffffff;
+  --color-surface-hover: #e3f5fc;
+
+  --color-risk-low: #2f9e44;
+  --color-risk-medium: #f59e0b;
+  --color-risk-high: #dc2626;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-surface text-slate-700 antialiased;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(46, 148, 185, 0.16), transparent 34%),
+    radial-gradient(circle at top right, rgba(172, 220, 238, 0.55), transparent 30%),
+    linear-gradient(180deg, #f7fdff 0%, #f0fbff 100%);
+}
+
+a {
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(46, 148, 185, 0.35);
+  border-radius: 9999px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(71, 80, 83, 0.12);
+  box-shadow: 0 18px 40px rgba(46, 148, 185, 0.08);
+}
+
+.glow-ring:focus-within {
+  box-shadow: 0 0 0 2px rgba(46, 148, 185, 0.28);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out both;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.4s infinite;
+}
+
+.text-gray-100,
+.text-gray-200 {
+  color: #475053 !important;
+}
+
+.text-gray-300 {
+  color: #5e696d !important;
+}
+
+.text-gray-400,
+.text-gray-500 {
+  color: #6e7a7f !important;
+}
+
+.border-white\/10 {
+  border-color: rgba(71, 80, 83, 0.14) !important;
+}
+
+.bg-white\/5,
+.hover\:bg-white\/5:hover {
+  background: rgba(172, 220, 238, 0.18) !important;
+}
+
+.hover\:bg-white\/10:hover {
+  background: rgba(172, 220, 238, 0.26) !important;
+}

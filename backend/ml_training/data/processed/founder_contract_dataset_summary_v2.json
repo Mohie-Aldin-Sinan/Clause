@@ -1,0 +1,247 @@
+{
+  "full_dataset": {
+    "total_rows": 2205,
+    "labels": {
+      "Acceptance Criteria": 169,
+      "Affiliate License-Licensee": 48,
+      "Affiliate License-Licensor": 60,
+      "Anti-Assignment": 22,
+      "Audit Rights": 152,
+      "Cap On Liability": 40,
+      "Change Of Control": 30,
+      "Confidentiality": 50,
+      "Data Protection": 51,
+      "Exclusivity": 244,
+      "Fees / Payment": 87,
+      "Governing Law": 43,
+      "IP Ownership Assignment": 68,
+      "Insurance": 48,
+      "License Grant": 40,
+      "Most Favored Nation": 48,
+      "No-Solicit Of Customers": 40,
+      "No-Solicit Of Employees": 40,
+      "Non-Compete": 84,
+      "Non-Disparagement": 40,
+      "Non-Transferable License": 60,
+      "Notices": 50,
+      "Preamble / Parties": 117,
+      "Services / Scope": 144,
+      "Support / SLA": 50,
+      "Termination For Convenience": 40,
+      "Third Party Beneficiary": 44,
+      "Uncapped Liability": 270,
+      "Warranty Duration": 26
+    },
+    "sources": {
+      "cuad_balanced": 1286,
+      "founder_india_v2": 22,
+      "founder_templates_v2": 897
+    },
+    "provenance_tiers": {
+      "silver_cuad": 1286,
+      "silver_founder": 919
+    },
+    "jurisdictions": {
+      "General Commercial": 1235,
+      "Global SaaS": 378,
+      "India": 543,
+      "Multi-jurisdiction": 25,
+      "United States": 24
+    }
+  },
+  "train_split": {
+    "total_rows": 1765,
+    "labels": {
+      "Acceptance Criteria": 135,
+      "Affiliate License-Licensee": 38,
+      "Affiliate License-Licensor": 48,
+      "Anti-Assignment": 18,
+      "Audit Rights": 122,
+      "Cap On Liability": 32,
+      "Change Of Control": 24,
+      "Confidentiality": 40,
+      "Data Protection": 41,
+      "Exclusivity": 196,
+      "Fees / Payment": 69,
+      "Governing Law": 35,
+      "IP Ownership Assignment": 54,
+      "Insurance": 38,
+      "License Grant": 32,
+      "Most Favored Nation": 38,
+      "No-Solicit Of Customers": 32,
+      "No-Solicit Of Employees": 32,
+      "Non-Compete": 68,
+      "Non-Disparagement": 32,
+      "Non-Transferable License": 48,
+      "Notices": 40,
+      "Preamble / Parties": 93,
+      "Services / Scope": 116,
+      "Support / SLA": 40,
+      "Termination For Convenience": 32,
+      "Third Party Beneficiary": 36,
+      "Uncapped Liability": 216,
+      "Warranty Duration": 20
+    },
+    "sources": {
+      "cuad_balanced": 1028,
+      "founder_india_v2": 15,
+      "founder_templates_v2": 722
+    },
+    "provenance_tiers": {
+      "silver_cuad": 1028,
+      "silver_founder": 737
+    },
+    "jurisdictions": {
+      "General Commercial": 985,
+      "Global SaaS": 303,
+      "India": 436,
+      "Multi-jurisdiction": 21,
+      "United States": 20
+    }
+  },
+  "valid_split": {
+    "total_rows": 220,
+    "labels": {
+      "Acceptance Criteria": 17,
+      "Affiliate License-Licensee": 5,
+      "Affiliate License-Licensor": 6,
+      "Anti-Assignment": 2,
+      "Audit Rights": 15,
+      "Cap On Liability": 4,
+      "Change Of Control": 3,
+      "Confidentiality": 5,
+      "Data Protection": 5,
+      "Exclusivity": 24,
+      "Fees / Payment": 9,
+      "Governing Law": 4,
+      "IP Ownership Assignment": 7,
+      "Insurance": 5,
+      "License Grant": 4,
+      "Most Favored Nation": 5,
+      "No-Solicit Of Customers": 4,
+      "No-Solicit Of Employees": 4,
+      "Non-Compete": 8,
+      "Non-Disparagement": 4,
+      "Non-Transferable License": 6,
+      "Notices": 5,
+      "Preamble / Parties": 12,
+      "Services / Scope": 14,
+      "Support / SLA": 5,
+      "Termination For Convenience": 4,
+      "Third Party Beneficiary": 4,
+      "Uncapped Liability": 27,
+      "Warranty Duration": 3
+    },
+    "sources": {
+      "cuad_balanced": 130,
+      "founder_india_v2": 3,
+      "founder_templates_v2": 87
+    },
+    "provenance_tiers": {
+      "silver_cuad": 130,
+      "silver_founder": 90
+    },
+    "jurisdictions": {
+      "General Commercial": 126,
+      "Global SaaS": 37,
+      "India": 53,
+      "Multi-jurisdiction": 3,
+      "United States": 1
+    }
+  },
+  "test_split": {
+    "total_rows": 220,
+    "labels": {
+      "Acceptance Criteria": 17,
+      "Affiliate License-Licensee": 5,
+      "Affiliate License-Licensor": 6,
+      "Anti-Assignment": 2,
+      "Audit Rights": 15,
+      "Cap On Liability": 4,
+      "Change Of Control": 3,
+      "Confidentiality": 5,
+      "Data Protection": 5,
+      "Exclusivity": 24,
+      "Fees / Payment": 9,
+      "Governing Law": 4,
+      "IP Ownership Assignment": 7,
+      "Insurance": 5,
+      "License Grant": 4,
+      "Most Favored Nation": 5,
+      "No-Solicit Of Customers": 4,
+      "No-Solicit Of Employees": 4,
+      "Non-Compete": 8,
+      "Non-Disparagement": 4,
+      "Non-Transferable License": 6,
+      "Notices": 5,
+      "Preamble / Parties": 12,
+      "Services / Scope": 14,
+      "Support / SLA": 5,
+      "Termination For Convenience": 4,
+      "Third Party Beneficiary": 4,
+      "Uncapped Liability": 27,
+      "Warranty Duration": 3
+    },
+    "sources": {
+      "cuad_balanced": 128,
+      "founder_india_v2": 4,
+      "founder_templates_v2": 88
+    },
+    "provenance_tiers": {
+      "silver_cuad": 128,
+      "silver_founder": 92
+    },
+    "jurisdictions": {
+      "General Commercial": 124,
+      "Global SaaS": 38,
+      "India": 54,
+      "Multi-jurisdiction": 1,
+      "United States": 3
+    }
+  },
+  "gold_review_queue": {
+    "total_rows": 300,
+    "labels": {
+      "Acceptance Criteria": 12,
+      "Affiliate License-Licensee": 12,
+      "Affiliate License-Licensor": 12,
+      "Anti-Assignment": 12,
+      "Cap On Liability": 12,
+      "Change Of Control": 12,
+      "Confidentiality": 12,
+      "Data Protection": 12,
+      "Exclusivity": 12,
+      "Fees / Payment": 12,
+      "Governing Law": 12,
+      "IP Ownership Assignment": 12,
+      "Insurance": 12,
+      "License Grant": 12,
+      "Most Favored Nation": 12,
+      "Non-Compete": 12,
+      "Non-Transferable License": 12,
+      "Notices": 12,
+      "Preamble / Parties": 12,
+      "Services / Scope": 12,
+      "Support / SLA": 12,
+      "Termination For Convenience": 12,
+      "Third Party Beneficiary": 12,
+      "Uncapped Liability": 12,
+      "Warranty Duration": 12
+    },
+    "sources": {
+      "cuad_balanced": 73,
+      "founder_india_v2": 6,
+      "founder_templates_v2": 221
+    },
+    "provenance_tiers": {
+      "gold_review_queue": 300
+    },
+    "jurisdictions": {
+      "General Commercial": 63,
+      "Global SaaS": 70,
+      "India": 157,
+      "Multi-jurisdiction": 2,
+      "United States": 8
+    }
+  }
+}

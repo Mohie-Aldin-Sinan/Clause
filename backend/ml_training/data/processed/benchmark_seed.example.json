@@ -1,0 +1,18 @@
+[
+  {
+    "id": "benchmark-governing-law-1",
+    "clause_type": "Governing Law",
+    "text": "This Agreement shall be governed by and construed in accordance with the laws of India.",
+    "benchmark_text": "This Agreement shall be governed by and construed in accordance with the laws of India.",
+    "source": "internal_seed",
+    "tags": ["balanced", "india"]
+  },
+  {
+    "id": "benchmark-liability-cap-1",
+    "clause_type": "Cap On Liability",
+    "text": "Except for willful misconduct, each party's aggregate liability shall not exceed the fees paid under this Agreement in the preceding twelve months.",
+    "benchmark_text": "Except for willful misconduct, each party's aggregate liability shall not exceed the fees paid under this Agreement in the preceding twelve months.",
+    "source": "internal_seed",
+    "tags": ["balanced", "mutual"]
+  }
+]

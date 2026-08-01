@@ -1,0 +1,361 @@
+clause_text,clause_type,risk_label
+"This Agreement shall be governed by and construed in accordance with the laws of India.",Governing Law,0
+"This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware.",Governing Law,0
+"The parties agree that the courts of Bengaluru, India shall have exclusive jurisdiction over disputes arising under this Agreement.",Governing Law,0
+"The parties agree that the courts of Mumbai, India shall have exclusive jurisdiction over disputes arising under this Agreement.",Governing Law,0
+"The parties agree that the courts of New York shall have exclusive jurisdiction over disputes arising under this Agreement.",Governing Law,0
+"This Agreement shall be governed by the laws of England and Wales, and both parties consent to the exclusive jurisdiction of London courts.",Governing Law,0
+"This Agreement shall be governed by the laws of Singapore, and the parties submit to the exclusive jurisdiction of Singapore courts.",Governing Law,0
+"The governing law shall be the law of India, excluding conflict of law principles.",Governing Law,0
+"Provider may change the governing law at any time by posting an updated policy on its website.",Governing Law,1
+"Customer consents to jurisdiction in any forum selected solely by Provider.",Governing Law,1
+"Provider may elect any governing law and forum in its sole discretion for any dispute.",Governing Law,1
+"The Company may move dispute resolution to any jurisdiction without notice to Customer.",Governing Law,1
+"Any dispute may be brought in any court chosen solely by the Licensor.",Governing Law,1
+"Customer irrevocably waives any objection to venue in any location selected by Provider.",Governing Law,1
+"Provider may amend the governing law and venue terms unilaterally at any time.",Governing Law,1
+"All disputes shall be subject to any forum the Supplier reasonably designates after a dispute arises.",Governing Law,1
+"Either party may terminate this Agreement for convenience upon thirty days prior written notice.",Termination For Convenience,0
+"Either party may terminate this Agreement for convenience upon sixty days prior written notice.",Termination For Convenience,0
+"Either party may terminate the Agreement for convenience after the initial term by providing forty five days notice.",Termination For Convenience,0
+"Customer may terminate this Agreement at any time on fifteen days written notice without penalty.",Termination For Convenience,0
+"Either party may terminate for convenience following the first contract year on sixty days written notice.",Termination For Convenience,0
+"Either party may terminate this Agreement for convenience upon ninety days prior written notice.",Termination For Convenience,0
+"Customer may terminate the Services for convenience on thirty days notice and pay only fees accrued through the termination date.",Termination For Convenience,0
+"Either party may end the relationship for convenience if it provides thirty days written notice and cooperates in transition.",Termination For Convenience,0
+"Only Provider may terminate this Agreement for convenience at any time while Customer has no corresponding right.",Termination For Convenience,1
+"Customer may terminate for convenience only upon payment of all remaining fees for the full contract term.",Termination For Convenience,1
+"Provider may terminate the Agreement for convenience immediately and without liability on written notice.",Termination For Convenience,1
+"Customer shall not have any termination for convenience right during the term of this Agreement.",Termination For Convenience,1
+"Customer may terminate for convenience only if Provider first consents in writing.",Termination For Convenience,1
+"Provider may terminate for convenience on one day's notice but Customer must remain liable for all minimum commitments.",Termination For Convenience,1
+"Only Licensor may exercise a convenience termination right, and Customer shall continue paying all fixed fees through the original expiration date.",Termination For Convenience,1
+"Customer may not terminate for convenience unless it pays an early termination fee equal to two years of charges.",Termination For Convenience,1
+"This Agreement shall automatically renew for successive one year periods unless either party gives thirty days prior written notice.",Renewal Term,0
+"The subscription renews monthly unless Customer cancels before the next billing cycle.",Renewal Term,0
+"The term shall renew automatically, but either party may opt out with fifteen days written notice before renewal.",Renewal Term,0
+"This Agreement automatically renews for additional one year terms unless either party delivers thirty days notice of non renewal.",Renewal Term,0
+"The Services renew quarterly unless Customer provides notice before the start of the next quarter.",Renewal Term,0
+"The Agreement renews annually unless either party notifies the other forty five days before the end of the then current term.",Renewal Term,0
+"This Agreement continues month to month after the initial term unless terminated by either party on thirty days notice.",Renewal Term,0
+"The Order Form renews automatically each year unless Customer or Provider gives written non renewal notice at least sixty days before expiry.",Renewal Term,0
+"This Agreement shall automatically renew for additional three year periods unless notice is given at least one hundred eighty days before expiration.",Renewal Term,1
+"The Agreement will renew indefinitely and Customer may not terminate during any renewal period.",Renewal Term,1
+"Customer must provide non renewal notice at least two hundred seventy days before the end of the term or the Agreement automatically renews for three more years.",Renewal Term,1
+"This Agreement renews automatically for successive five year terms unless Customer delivers non renewal notice nine months in advance.",Renewal Term,1
+"The renewal term shall be perpetual unless Supplier agrees otherwise in writing.",Renewal Term,1
+"The Services renew automatically and Customer's failure to provide non renewal notice by the specified window permanently waives cancellation rights.",Renewal Term,1
+"The term renews automatically for two year periods, and Customer may not terminate any renewal once it begins.",Renewal Term,1
+"This subscription renews automatically for four years unless Customer gives notice one year before expiration.",Renewal Term,1
+"Each party's aggregate liability under this Agreement shall not exceed the fees paid by Customer in the prior twelve months.",Cap On Liability,0
+"Except for fraud and willful misconduct, each party's liability shall be capped at the total fees paid under this Agreement.",Cap On Liability,0
+"Supplier's maximum liability arising out of this Agreement shall not exceed INR 500000.",Cap On Liability,0
+"The aggregate liability of either party shall not exceed the amounts paid or payable in the twelve months preceding the claim.",Cap On Liability,0
+"Except for breaches of confidentiality and fraud, each party's aggregate liability shall be limited to fees paid in the previous six months.",Cap On Liability,0
+"The parties agree that total liability shall not exceed one times the fees paid under the applicable Order Form.",Cap On Liability,0
+"Each party's liability is limited to the greater of fees paid in the prior year or INR 100000.",Cap On Liability,0
+"The maximum liability of Provider for all claims under this Agreement shall not exceed the subscription fees paid in the preceding twelve months.",Cap On Liability,0
+"Customer's liability is uncapped, while Provider's liability is capped at fees paid.",Cap On Liability,1
+"The liability cap shall not apply to any claim made by Provider against Customer.",Cap On Liability,1
+"Provider's liability shall be capped at fees paid, but Customer shall remain liable without limit for any alleged breach.",Cap On Liability,1
+"Only Supplier benefits from the liability cap, and Customer liability remains unlimited.",Cap On Liability,1
+"The cap applies solely to claims against Licensor and shall not limit claims brought by Licensor.",Cap On Liability,1
+"Customer acknowledges that Provider's liability shall be capped at one month of fees regardless of the actual damages suffered.",Cap On Liability,1
+"Provider's liability shall not exceed nominal fees, while Customer assumes all losses in excess of such amount.",Cap On Liability,1
+"The cap on liability protects only Company and its affiliates, but not Customer.",Cap On Liability,1
+"In no event shall either party be liable for indirect, incidental, or consequential damages.",Limitation Of Liability,0
+"Neither party shall be liable for lost profits, special damages, or punitive damages arising from this Agreement.",Limitation Of Liability,0
+"The parties exclude liability only for remote and consequential damages while preserving direct damage claims.",Limitation Of Liability,0
+"Except for fraud and willful misconduct, neither party shall be liable for incidental, special, or consequential damages.",Limitation Of Liability,0
+"Neither party shall be liable for loss of revenue, profits, or goodwill, except to the extent prohibited by law.",Limitation Of Liability,0
+"The parties disclaim consequential and punitive damages, but direct damages remain available subject to the liability cap.",Limitation Of Liability,0
+"Neither party shall recover special, exemplary, or indirect damages in connection with the Agreement.",Limitation Of Liability,0
+"Except for payment obligations and confidentiality breaches, neither party is liable for incidental or consequential damages.",Limitation Of Liability,0
+"Provider disclaims all liability of every kind, including direct damages caused by its own negligence.",Limitation Of Liability,1
+"Customer waives all remedies and agrees Provider shall have no liability whatsoever under any circumstances.",Limitation Of Liability,1
+"Licensor shall not be liable for any damages, whether direct, indirect, incidental, special, or otherwise, arising from any cause whatsoever.",Limitation Of Liability,1
+"Provider disclaims liability for direct, special, incidental, consequential, and all other damages of every kind.",Limitation Of Liability,1
+"Customer's sole remedy for any breach is termination, and Provider shall have no monetary liability whatsoever.",Limitation Of Liability,1
+"Supplier shall not be liable for direct damages even where such damages result from Supplier's own misconduct.",Limitation Of Liability,1
+"All remedies against Provider are waived, including claims for direct damages and statutory relief.",Limitation Of Liability,1
+"Under no circumstances shall Company be liable for any claim of any nature, including direct damages and restitution.",Limitation Of Liability,1
+"Company shall have unlimited liability for all claims, losses, damages, and expenses arising out of or related to this Agreement.",Uncapped Liability,1
+"Customer shall indemnify and hold harmless Provider without any monetary cap or limitation.",Uncapped Liability,1
+"Provider's liability for breach of confidentiality, data loss, service failure, and all related claims shall be unlimited.",Uncapped Liability,1
+"The parties acknowledge that Customer liability shall be uncapped for any breach of this Agreement.",Uncapped Liability,1
+"Customer shall be liable without limit for all losses, damages, expenses, and third party claims.",Uncapped Liability,1
+"Liability for all claims under this Agreement shall be unlimited with respect to Customer.",Uncapped Liability,1
+"Customer's indemnity obligations shall apply without cap, threshold, or other limitation.",Uncapped Liability,1
+"The Company may recover all losses from Customer without any maximum cap.",Uncapped Liability,1
+"Either party may assign this Agreement to an affiliate upon prior written notice to the other party.",Anti-Assignment,0
+"Neither party may assign this Agreement without prior written consent, except to an affiliate or successor in connection with a merger or sale of substantially all assets.",Anti-Assignment,0
+"Either party may assign this Agreement to a successor in connection with a merger, acquisition, or sale of substantially all assets.",Anti-Assignment,0
+"Neither party may assign without consent, provided that either party may assign to an affiliate on notice.",Anti-Assignment,0
+"Customer may assign this Agreement to a parent, subsidiary, or affiliate upon written notice.",Anti-Assignment,0
+"Assignment is prohibited without consent except in connection with a bona fide corporate reorganization or sale of business.",Anti-Assignment,0
+"Either party may assign the Agreement to an affiliate or successor if the assignee agrees in writing to assume all obligations.",Anti-Assignment,0
+"The Agreement may be assigned by either party to a successor entity in connection with a change in ownership of substantially all assets.",Anti-Assignment,0
+"Customer may not assign this Agreement directly or indirectly, by operation of law or otherwise, and any attempted assignment shall permit immediate termination by Provider.",Anti-Assignment,1
+"Any direct or indirect change in control of Customer shall be deemed an assignment requiring Supplier consent.",Anti-Assignment,1
+"Customer may not assign, delegate, transfer, or subcontract any rights or obligations without Company's prior written approval, which may be withheld in its sole discretion.",Anti-Assignment,1
+"Any merger involving Customer shall be treated as an assignment and shall be void without Provider consent.",Anti-Assignment,1
+"Customer may not transfer this Agreement to an affiliate, purchaser, or successor under any circumstances.",Anti-Assignment,1
+"Any attempted assignment by Customer shall be null and void and shall constitute a material breach.",Anti-Assignment,1
+"No assignment by Customer is permitted even in connection with a sale of substantially all assets.",Anti-Assignment,1
+"Provider may terminate immediately if Customer undergoes any reorganization, transfer, or assignment without prior consent.",Anti-Assignment,1
+"A change of control of either party shall not require consent provided the surviving entity assumes this Agreement.",Change Of Control,0
+"Customer may undergo a merger or acquisition without consent so long as the successor entity agrees to be bound by this Agreement.",Change Of Control,0
+"A change of control shall be permitted if the acquiring entity has substantially similar financial standing and assumes all obligations.",Change Of Control,0
+"Either party may complete a change of control transaction on prior written notice if the successor agrees to honor this Agreement.",Change Of Control,0
+"A merger or sale of substantially all assets is permitted if the transferee accepts all obligations under this Agreement.",Change Of Control,0
+"Change of control is allowed without consent where the surviving entity continues performing the Agreement.",Change Of Control,0
+"A change in ownership shall not affect this Agreement if the acquiring entity assumes all liabilities hereunder.",Change Of Control,0
+"The Agreement remains binding following any permitted change of control or internal restructuring.",Change Of Control,0
+"Any change of control of Customer requires Provider's prior written consent and may be grounds for immediate termination.",Change Of Control,1
+"Provider may terminate this Agreement if Customer experiences any direct or indirect change of control.",Change Of Control,1
+"A change in beneficial ownership of Customer constitutes a breach unless Supplier approves in advance.",Change Of Control,1
+"Customer shall notify Provider at least ninety days before any change of control and obtain written approval.",Change Of Control,1
+"No merger, acquisition, recapitalization, or transfer of voting control by Customer shall be effective without Licensor consent.",Change Of Control,1
+"Any change of control involving Customer shall trigger immediate acceleration of all payment obligations.",Change Of Control,1
+"Customer's change of control automatically terminates this Agreement unless Company elects otherwise.",Change Of Control,1
+"Provider may revise pricing or terminate services upon any change of control of Customer.",Change Of Control,1
+"Provider shall have the right to audit Customer's books and records once per year during normal business hours on reasonable notice.",Audit Rights,0
+"Customer shall maintain accurate records and permit one annual audit by Supplier on thirty days prior notice.",Audit Rights,0
+"Licensor may audit relevant usage records no more than once annually and at its own expense unless a material underpayment is discovered.",Audit Rights,0
+"Provider may review Customer's compliance records on reasonable notice not more than once every twelve months.",Audit Rights,0
+"Any audit shall occur during business hours, in a manner designed to minimize disruption, and no more than one time per calendar year.",Audit Rights,0
+"Customer shall provide reasonable cooperation with audits limited to records relevant to fees due under this Agreement.",Audit Rights,0
+"Audits are permitted once annually and only by an independent auditor bound by confidentiality obligations.",Audit Rights,0
+"Supplier may conduct a compliance audit on thirty days notice during normal business hours and only to verify contractual compliance.",Audit Rights,0
+"Provider may audit Customer's systems, facilities, books, records, and personnel at any time without notice.",Audit Rights,1
+"Licensor may conduct unlimited audits at Customer's expense whenever it deems necessary.",Audit Rights,1
+"Supplier may remotely access Customer systems at any time to verify compliance and security practices.",Audit Rights,1
+"Provider may perform audits repeatedly and without limitation on scope, duration, or frequency.",Audit Rights,1
+"Customer shall reimburse all audit costs regardless of outcome and provide unrestricted access to internal records.",Audit Rights,1
+"Licensor may engage any third party auditor to inspect Customer's confidential business information without prior notice.",Audit Rights,1
+"The audit right includes access to source systems, financial records, employee devices, and all related documents on demand.",Audit Rights,1
+"Provider may conduct on site inspections at any hour and suspend service if Customer delays audit access.",Audit Rights,1
+"The warranty period for the Services shall be ninety days from delivery.",Warranty Duration,0
+"Provider warrants that the Services will materially conform to the documentation for sixty days after delivery.",Warranty Duration,0
+"The software warranty shall continue for thirty days following acceptance.",Warranty Duration,0
+"Supplier warrants the deliverables for one hundred twenty days after final acceptance.",Warranty Duration,0
+"The warranty period will last for ninety days and Provider will correct material defects discovered during that period.",Warranty Duration,0
+"Vendor warrants the Services for six months following implementation.",Warranty Duration,0
+"A limited warranty applies for forty five days after delivery of the deliverables.",Warranty Duration,0
+"The parties agree to a one year warranty for hardware and a ninety day warranty for related services.",Warranty Duration,0
+"Provider disclaims all warranties and gives no assurance as to performance, merchantability, or fitness for any purpose.",Warranty Duration,1
+"Any warranty expires immediately upon delivery and Customer waives all other statutory or implied warranties.",Warranty Duration,1
+"The warranty period is limited to five days after delivery.",Warranty Duration,1
+"Provider makes no warranty and shall have no obligation to correct defects after installation.",Warranty Duration,1
+"All services are provided as is without any express, implied, statutory, or other warranty.",Warranty Duration,1
+"Customer acknowledges that no warranty period applies to any deliverable under this Agreement.",Warranty Duration,1
+"The sole warranty lasts only until the end of the day on which the software is first made available.",Warranty Duration,1
+"Licensor excludes all obligations regarding defects, uptime, or conformance to documentation.",Warranty Duration,1
+"Provider shall maintain commercially reasonable cyber liability and general liability insurance throughout the term.",Insurance,0
+"Supplier will carry general liability, professional liability, and workers compensation insurance during the term of this Agreement.",Insurance,0
+"Each party shall maintain insurance coverage required by applicable law and provide certificates upon request.",Insurance,0
+"Vendor shall keep in force professional indemnity insurance and cyber coverage in amounts customary for the industry.",Insurance,0
+"Provider will maintain general liability coverage of not less than INR 10000000 while services are performed.",Insurance,0
+"Contractor shall maintain workers compensation and employer liability insurance during the performance of the Agreement.",Insurance,0
+"The parties shall each maintain reasonable insurance appropriate to their obligations under the Agreement.",Insurance,0
+"Supplier shall furnish evidence of insurance coverage upon written request no more than once annually.",Insurance,0
+"Customer shall obtain and maintain all insurance required by Provider in amounts Provider may revise at any time.",Insurance,1
+"Customer must carry unlimited insurance coverage naming Provider and all affiliates as additional insureds.",Insurance,1
+"Provider may suspend services if Customer fails to procure any insurance that Provider deems appropriate in its sole discretion.",Insurance,1
+"Customer shall maintain insurance in amounts determined solely by Supplier and reimburse Supplier for any uninsured losses.",Insurance,1
+"Customer is solely responsible for all insurance requirements and assumes all risk if coverage is unavailable or denied.",Insurance,1
+"Licensor may demand additional coverage at any time and Customer must comply immediately at its own expense.",Insurance,1
+"Customer shall provide insurance certificates within twenty four hours of request or be deemed in breach.",Insurance,1
+"Customer shall maintain insurance for all affiliates, contractors, and end users without limitation.",Insurance,1
+"All intellectual property created specifically for Customer under this Agreement shall belong to Customer upon full payment.",IP Ownership Assignment,0
+"Contractor hereby assigns to Company all right, title, and interest in work product created exclusively for Company under this Agreement.",IP Ownership Assignment,0
+"Each party retains ownership of its pre existing intellectual property, and custom deliverables created for Customer shall vest in Customer upon payment.",IP Ownership Assignment,0
+"Vendor assigns to Customer all deliverables developed solely for Customer under the Statement of Work.",IP Ownership Assignment,0
+"The parties agree that background technology remains with the contributing party and project specific deliverables are assigned to Customer after payment.",IP Ownership Assignment,0
+"Service Provider retains ownership of its tools and templates, but assigns bespoke deliverables created exclusively for Customer.",IP Ownership Assignment,0
+"Contractor shall execute documents reasonably necessary to confirm Customer's ownership of assigned work product.",IP Ownership Assignment,0
+"Work product developed by Contractor solely for Customer shall be deemed made for hire to the extent permitted by law.",IP Ownership Assignment,0
+"Provider shall own all intellectual property arising from the Services, including any deliverables paid for by Customer.",IP Ownership Assignment,1
+"Customer hereby assigns to Provider all suggestions, improvements, feedback, and derivative works related to the Services.",IP Ownership Assignment,1
+"All work product, whether generic or customized, shall be the exclusive property of Supplier and Customer shall have no ownership rights.",IP Ownership Assignment,1
+"Provider retains all rights in deliverables created for Customer and grants only a revocable license to use them.",IP Ownership Assignment,1
+"Customer irrevocably assigns to Company all ideas, feedback, configurations, and derivative works created through use of the platform.",IP Ownership Assignment,1
+"Any customization developed during the engagement shall belong solely to Provider regardless of Customer funding.",IP Ownership Assignment,1
+"Customer shall not acquire any ownership interest in deliverables, source materials, or enhancements produced under this Agreement.",IP Ownership Assignment,1
+"All intellectual property connected to the project shall vest in Supplier automatically and permanently.",IP Ownership Assignment,1
+"Provider grants Customer a non exclusive, worldwide, royalty free license to use the Software during the term.",License Grant,0
+"Licensor grants Customer a non exclusive, non transferable license to access and use the Services for internal business purposes.",License Grant,0
+"Customer receives a limited, revocable, non exclusive license to use the deliverables in accordance with this Agreement.",License Grant,0
+"Supplier grants Customer a license to use the software for its internal operations during the subscription term.",License Grant,0
+"The Agreement grants Customer a non exclusive right to use the Services solely for its internal business purposes.",License Grant,0
+"Provider grants Customer a license to access the platform during the applicable subscription term on the agreed number of seats.",License Grant,0
+"Licensor grants a limited license to use the documentation and software in object code form during the term.",License Grant,0
+"Customer may use the Services for internal business purposes under a non exclusive subscription license.",License Grant,0
+"Licensor may revoke the license at any time in its sole discretion without refund.",License Grant,1
+"Customer's license is terminable immediately upon any suspected breach, as determined solely by Provider.",License Grant,1
+"The license is non cancelable and may be withdrawn by Company for convenience at any time.",License Grant,1
+"Customer receives a restricted license that may be suspended or modified by Provider without prior notice.",License Grant,1
+"The granted license may be reduced, revoked, or conditioned on additional fees at Supplier's discretion.",License Grant,1
+"Licensor may limit or revoke usage rights whenever it believes Customer's use is undesirable.",License Grant,1
+"Provider may terminate or narrow the license immediately upon any event it reasonably considers adverse.",License Grant,1
+"Customer's license rights are subject to ongoing discretionary approval by Company.",License Grant,1
+"The license granted under this Agreement is non transferable except to an affiliate with Provider's consent.",Non-Transferable License,0
+"Customer may not sublicense, assign, or transfer the licensed software except as expressly permitted under this Agreement.",Non-Transferable License,0
+"The subscription license is non transferable and limited to Customer's internal business use.",Non-Transferable License,0
+"Customer may not assign or sublicense the license except to a permitted successor under the Agreement.",Non-Transferable License,0
+"The license is non transferable, but may be used by Customer's employees and contractors for internal business purposes.",Non-Transferable License,0
+"Customer may not resell or sublicense the Services without Provider's prior written consent.",Non-Transferable License,0
+"The licensed rights may be used only by Customer and are not assignable except as part of a permitted change of control.",Non-Transferable License,0
+"The license is personal to Customer and may not be transferred except as otherwise expressly allowed.",Non-Transferable License,0
+"The license is non transferable and may be revoked immediately if Customer undergoes any internal reorganization.",Non-Transferable License,1
+"Customer may not allow affiliates, contractors, or advisers to access the software under any circumstances.",Non-Transferable License,1
+"The license terminates automatically if Customer changes ownership, structure, or place of business.",Non-Transferable License,1
+"Any indirect access by Customer's consultant or service provider constitutes an unauthorized transfer and material breach.",Non-Transferable License,1
+"The non transferable nature of the license prohibits all sharing with affiliates even if fully controlled by Customer.",Non-Transferable License,1
+"Customer shall not permit any group entity to derive any benefit from the software without a separate license from Provider.",Non-Transferable License,1
+"Any outsourcing or managed service arrangement by Customer will void the license immediately.",Non-Transferable License,1
+"The license is personal, non delegable, and terminates if any third party assists Customer in using the software.",Non-Transferable License,1
+"Upon termination, Provider shall provide reasonable transition assistance for up to thirty days at standard rates.",Post-Termination Services,0
+"Supplier will cooperate for a sixty day transition period after expiration or termination upon mutually agreed fees.",Post-Termination Services,0
+"Provider shall make commercially reasonable efforts to assist Customer with orderly migration of services after termination.",Post-Termination Services,0
+"The parties will discuss in good faith a short transition support period following termination.",Post-Termination Services,0
+"Upon request, Provider shall provide export assistance and transition support for thirty days after termination.",Post-Termination Services,0
+"Vendor agrees to provide reasonable disengagement assistance for up to forty five days following termination.",Post-Termination Services,0
+"Transition services following termination shall be available at Provider's then current professional service rates.",Post-Termination Services,0
+"Provider shall assist Customer in transitioning data and configurations for a limited period after termination.",Post-Termination Services,0
+"Provider has no obligation to provide any post termination services, transition support, or data export assistance.",Post-Termination Services,1
+"All support and access cease immediately upon termination and Provider may delete Customer data without further notice.",Post-Termination Services,1
+"Supplier shall have no duty to cooperate in any transition to a replacement provider.",Post-Termination Services,1
+"Customer acknowledges that no migration support, export tools, or offboarding services will be available after termination.",Post-Termination Services,1
+"Upon termination, Provider may immediately disable all access and permanently erase data without any transition period.",Post-Termination Services,1
+"Vendor shall not provide any assistance for migration, handover, or continuation of services after expiration.",Post-Termination Services,1
+"No post termination obligations apply to Supplier, and all data may be destroyed instantly at the end of the term.",Post-Termination Services,1
+"Provider may charge any amount it chooses for any transition request after termination.",Post-Termination Services,1
+"Either party may seek equitable relief, and nothing in this Agreement limits any claim that a party may bring in law or equity.",Covenant Not To Sue,0
+"The release of claims does not apply to fraud, willful misconduct, or obligations expressly surviving termination.",Covenant Not To Sue,0
+"Each party releases the other only with respect to matters expressly settled in this Agreement, excluding unknown future claims.",Covenant Not To Sue,0
+"No covenant not to sue shall limit a party's right to enforce confidentiality, payment, or intellectual property obligations.",Covenant Not To Sue,0
+"The mutual release applies solely to claims arising before the effective date and excludes claims based on fraud or intentional misconduct.",Covenant Not To Sue,0
+"Each party retains the right to seek injunctive relief for breaches of confidentiality or misuse of intellectual property.",Covenant Not To Sue,0
+"This release shall not prevent either party from asserting claims necessary to enforce this Agreement.",Covenant Not To Sue,0
+"The parties waive only those claims specifically identified in the settlement statement attached as Exhibit A.",Covenant Not To Sue,0
+"Customer irrevocably waives and releases all known and unknown claims against Provider arising from any matter whatsoever.",Covenant Not To Sue,1
+"Customer covenants not to sue Provider, its affiliates, officers, employees, contractors, licensors, or customers under any theory of liability.",Covenant Not To Sue,1
+"The release of claims is absolute, perpetual, and applies regardless of future misconduct by Provider.",Covenant Not To Sue,1
+"Customer agrees never to assert any legal or equitable claim against Company related in any way to the Services.",Covenant Not To Sue,1
+"The covenant not to sue extends to all future claims, whether known or unknown, suspected or unsuspected.",Covenant Not To Sue,1
+"Customer waives all statutory protections concerning unknown claims and releases every possible claim forever.",Covenant Not To Sue,1
+"The covenant not to sue applies broadly to any dispute connected directly or indirectly to Provider's business.",Covenant Not To Sue,1
+"Customer's covenant not to sue survives indefinitely and covers all affiliates and successors of Provider.",Covenant Not To Sue,1
+"The parties agree that no third party beneficiaries are created by this Agreement.",Third Party Beneficiary,0
+"This Agreement is for the sole benefit of the parties and their permitted successors and assigns, and no third party shall have rights hereunder.",Third Party Beneficiary,0
+"No provision of this Agreement is intended to confer any benefit or right upon any person other than the parties.",Third Party Beneficiary,0
+"There are no third party beneficiaries to this Agreement except as expressly stated in a written amendment signed by both parties.",Third Party Beneficiary,0
+"Nothing in this Agreement shall create any enforceable rights in favor of any non party.",Third Party Beneficiary,0
+"The Agreement is binding only on the parties and their permitted successors and assigns and creates no rights in others.",Third Party Beneficiary,0
+"No third party is intended to benefit from or enforce this Agreement.",Third Party Beneficiary,0
+"Except as expressly provided, no third party beneficiary rights arise under this Agreement.",Third Party Beneficiary,0
+"Provider's affiliates, licensors, contractors, distributors, and customers are intended third party beneficiaries of all limitation of liability and payment provisions.",Third Party Beneficiary,1
+"All affiliates of Supplier shall be entitled to enforce any provision of this Agreement as third party beneficiaries.",Third Party Beneficiary,1
+"Customer acknowledges that any party designated by Provider may rely on and enforce this Agreement.",Third Party Beneficiary,1
+"The Agreement confers direct enforcement rights on all subcontractors and future business partners of Provider.",Third Party Beneficiary,1
+"All current and future affiliates of Company shall be deemed express third party beneficiaries.",Third Party Beneficiary,1
+"Provider may designate additional third party beneficiaries by updating its online terms from time to time.",Third Party Beneficiary,1
+"Licensor's investors, officers, employees, and commercial partners are intended beneficiaries of this Agreement.",Third Party Beneficiary,1
+"Customer agrees that any successor service provider selected by Company may enforce this Agreement as a third party beneficiary.",Third Party Beneficiary,1
+"Each party shall comply with applicable laws and maintain its own internal policies regarding competition and fair dealing.",Most Favored Nation,0
+"No most favored nation commitment applies unless expressly set out in an Order Form signed by both parties.",Most Favored Nation,0
+"Any most favored pricing rights must be agreed in writing in the applicable commercial schedule.",Most Favored Nation,0
+"The parties acknowledge that no exclusivity or most favored nation promise exists except as expressly stated herein.",Most Favored Nation,0
+"Supplier does not grant Customer any rights to pricing parity absent a separately negotiated amendment.",Most Favored Nation,0
+"No party shall be obligated to offer terms equal to those offered to third parties unless expressly stated in writing.",Most Favored Nation,0
+"There is no most favored nation clause in this Agreement except as contained in a mutually executed addendum.",Most Favored Nation,0
+"Any pricing concessions to third parties shall not create implied rights for Customer.",Most Favored Nation,0
+"Provider shall automatically receive terms no less favorable than those granted by Customer to any other service provider worldwide.",Most Favored Nation,1
+"Customer agrees that if it offers any third party better pricing or commercial terms, those terms shall apply automatically to Provider.",Most Favored Nation,1
+"Supplier shall receive the best terms offered by Customer to any other vendor now or in the future.",Most Favored Nation,1
+"Customer must disclose all competing offers and adjust this Agreement immediately to match the most favorable terms provided elsewhere.",Most Favored Nation,1
+"The most favored nation commitment applies globally across all products, affiliates, and future offerings of Customer.",Most Favored Nation,1
+"Any discount, rebate, or improved commercial term given to a third party shall automatically reduce the fees payable by Provider.",Most Favored Nation,1
+"Customer shall provide Provider the most advantageous rights, pricing, and remedies offered to any current or future counterparty.",Most Favored Nation,1
+"The most favored nation obligation survives termination and applies to all renewals and replacement contracts.",Most Favored Nation,1
+"The parties shall not make false or misleading statements about each other.",Non-Disparagement,0
+"Each party agrees not to knowingly disparage the other or its products in public communications.",Non-Disparagement,0
+"The parties shall refrain from making materially false or defamatory statements about each other.",Non-Disparagement,0
+"Each party agrees not to issue public statements intended to damage the reputation of the other party.",Non-Disparagement,0
+"The parties shall act in good faith and avoid malicious public remarks about each other.",Non-Disparagement,0
+"Neither party will publish statements it knows to be false and harmful to the reputation of the other.",Non-Disparagement,0
+"A party may communicate truthful information required by law or regulatory process notwithstanding this non disparagement obligation.",Non-Disparagement,0
+"Nothing herein restricts a party from responding truthfully to legal or regulatory inquiries.",Non-Disparagement,0
+"Customer shall never make any negative comment, whether true or false, regarding Provider or its personnel in any public or private setting.",Non-Disparagement,1
+"Customer agrees not to criticize Provider in any manner whatsoever and acknowledges that any negative statement constitutes material breach.",Non-Disparagement,1
+"The non disparagement obligation applies forever and prohibits even truthful statements that could reflect adversely on Company.",Non-Disparagement,1
+"Customer may not discuss any dissatisfaction with the Services on social media, with customers, with investors, or with regulators.",Non-Disparagement,1
+"Any communication by Customer that Provider deems negative shall constitute disparagement.",Non-Disparagement,1
+"Customer shall procure the same non disparagement covenant from all of its employees, advisers, and investors.",Non-Disparagement,1
+"The restriction on disparagement survives indefinitely and bars truthful comparative statements about service quality.",Non-Disparagement,1
+"Customer waives any right to public criticism even where Provider has materially breached the Agreement.",Non-Disparagement,1
+"Either party may seek competitive opportunities so long as it does not misuse the other's confidential information.",Non-Compete,0
+"Nothing in this Agreement prohibits either party from engaging in lawful business activities outside the scope of the project.",Non-Compete,0
+"No non compete restriction applies except with respect to misuse of confidential information.",Non-Compete,0
+"The parties acknowledge that this Agreement does not restrict either party from operating in the same market generally.",Non-Compete,0
+"Contractor remains free to provide services to other clients so long as confidential information is protected.",Non-Compete,0
+"No exclusivity or non compete obligation shall apply unless expressly stated in a signed Statement of Work.",Non-Compete,0
+"Employee may engage in other lawful business activities outside working hours provided there is no conflict of interest.",Non-Compete,0
+"The Agreement does not prevent either party from pursuing unrelated commercial activities.",Non-Compete,0
+"Customer shall not directly or indirectly compete with Provider in any market worldwide during the term and for three years thereafter.",Non-Compete,1
+"Contractor shall not provide services to any business that competes with Company for a period of two years following termination.",Non-Compete,1
+"Customer agrees not to develop, market, distribute, or support any product similar to the Services anywhere in the world.",Non-Compete,1
+"The non compete restriction applies globally and prohibits Customer from participating in any competing business as owner, employee, adviser, or investor.",Non-Compete,1
+"For five years after termination, Customer may not engage in any activity that Company reasonably considers competitive.",Non-Compete,1
+"Contractor shall not work for any competitor, potential competitor, or substitute service provider during the engagement and for twenty four months afterward.",Non-Compete,1
+"Customer may not build, buy, license, or invest in any software that competes with Provider's platform.",Non-Compete,1
+"The non compete restriction extends to all affiliates, officers, employees, and contractors of Customer.",Non-Compete,1
+"Each party retains the right to work with other partners and customers, subject only to confidentiality obligations.",Exclusivity,0
+"No exclusivity obligation exists unless expressly set out in the applicable Order Form.",Exclusivity,0
+"Supplier may provide similar services to other clients during the term of this Agreement.",Exclusivity,0
+"Customer is free to purchase competing services so long as it complies with minimum commitments expressly agreed.",Exclusivity,0
+"The parties acknowledge that the relationship is non exclusive unless otherwise stated in writing.",Exclusivity,0
+"Nothing in this Agreement prevents either party from entering into similar arrangements with third parties.",Exclusivity,0
+"This arrangement is non exclusive and does not restrict Customer from evaluating alternative vendors.",Exclusivity,0
+"Except as stated in a signed Statement of Work, neither party grants exclusivity to the other.",Exclusivity,0
+"Customer shall purchase all of its requirements for the relevant services exclusively from Provider during the term and any renewal period.",Exclusivity,1
+"Customer agrees not to engage any competing vendor for similar services anywhere in the Territory.",Exclusivity,1
+"The arrangement is exclusive and Customer shall not source substitute products from any other supplier.",Exclusivity,1
+"During the term and for one year thereafter, Customer shall not contract with any provider offering comparable functionality.",Exclusivity,1
+"Customer shall direct all present and future requirements exclusively to Company.",Exclusivity,1
+"Any purchase of competing services by Customer constitutes material breach and triggers immediate liquidated damages.",Exclusivity,1
+"Customer may not test, evaluate, or pilot any competing product during the term.",Exclusivity,1
+"The exclusivity obligation applies to all affiliates and business units of Customer worldwide.",Exclusivity,1
+"Customer may not solicit Provider's employees for employment during the term and for twelve months thereafter.",No-Solicit Of Employees,0
+"Each party agrees not to knowingly solicit for hire the other party's employees involved in the project for twelve months.",No-Solicit Of Employees,0
+"The parties shall not directly solicit each other's employees who materially participated in the services for one year.",No-Solicit Of Employees,0
+"A general public job posting shall not constitute solicitation under this Agreement.",No-Solicit Of Employees,0
+"Neither party shall intentionally recruit or hire the other party's employees assigned to the account during the term and six months after termination.",No-Solicit Of Employees,0
+"The employee non solicitation covenant excludes responses to public advertisements and independent recruiter outreach not directed at a specific employee.",No-Solicit Of Employees,0
+"The parties agree to a limited non solicitation restriction covering only employees who had direct project involvement.",No-Solicit Of Employees,0
+"No party shall induce the other's key employees to leave employment during the term and for nine months thereafter.",No-Solicit Of Employees,0
+"Customer shall not hire, solicit, engage, or discuss employment with any current or former employee, adviser, or contractor of Provider for five years.",No-Solicit Of Employees,1
+"The non solicitation restriction applies to all employees worldwide, regardless of whether they had any involvement with the services.",No-Solicit Of Employees,1
+"Customer shall pay Provider two years of compensation for any breach of the no hire covenant.",No-Solicit Of Employees,1
+"Customer may not employ or engage any person who has ever worked for Provider, whether directly or indirectly.",No-Solicit Of Employees,1
+"The no solicitation covenant extends indefinitely and applies to all former, current, and future personnel of Company.",No-Solicit Of Employees,1
+"Any communication by Customer with Provider personnel regarding employment or consulting opportunities is prohibited.",No-Solicit Of Employees,1
+"Customer shall ensure its affiliates, investors, and recruitment agents comply with the no solicitation restrictions.",No-Solicit Of Employees,1
+"The no hire restriction survives forever and applies to any role, including consulting, advisory, and internship positions.",No-Solicit Of Employees,1
+"The parties will each bear their own costs in connection with performing this Agreement unless otherwise stated.",Document Name,0
+"This Master Services Agreement sets out the terms under which Provider will deliver software and support services to Customer.",Document Name,0
+"This Statement of Work supplements the Master Services Agreement between the parties.",Document Name,0
+"This Data Processing Addendum forms part of and is subject to the Agreement between the parties.",Document Name,0
+"This Order Form is incorporated into the Master Subscription Agreement.",Document Name,0
+"This Consulting Agreement sets forth the terms governing the services to be provided by Contractor to Company.",Document Name,0
+"This Reseller Agreement establishes the rights and obligations of the parties regarding resale of the Products.",Document Name,0
+"This License Agreement governs Customer's use of the Software and related support services.",Document Name,0
+"This clickwrap policy and all related online materials, as amended from time to time, constitute the complete agreement.",Document Name,1
+"This Agreement includes any future online terms, guidelines, policies, FAQs, and materials that Provider may publish at its discretion.",Document Name,1
+"The contractual documents include all current and future website terms selected by Company in its sole discretion.",Document Name,1
+"This Agreement automatically incorporates all Provider policies and updates without further notice.",Document Name,1
+"The operative agreement includes all manuals, platform notices, support rules, and future posted materials.",Document Name,1
+"Company may designate additional governing documents by updating its website at any time.",Document Name,1
+"The binding contract consists of this Order Form together with any future documents Provider references from time to time.",Document Name,1
+"All online terms published by Supplier now or later are automatically incorporated into this Agreement.",Document Name,1
