@@ -1,235 +1,225 @@
 # Clause
 
-Clause is a full-stack contract review and negotiation workspace built for startup and SMB legal workflows. It combines clause classification, risk scoring, benchmark retrieval, structured reporting, collaboration, and export tools in a single application.
+**A contract review and negotiation workspace for startups and small businesses.**
 
-## Highlights
+Clause reads a contract PDF, splits it into clauses, labels each one (liability, IP, privacy, termination and more), scores its risk, checks it against your own playbook rules and benchmark language, and produces a structured review report. Teams can then comment on clauses, run negotiation rounds, share the workspace and export redline-ready drafts.
 
-- Upload and analyze contract PDFs through a FastAPI backend and React frontend
-- Classify clauses across commercial, liability, IP, privacy, and termination categories
-- Score contractual risk and surface high-priority review items
-- Compare clauses against benchmark language stored in Qdrant
-- Generate structured review reports, comments, negotiation rounds, and shareable workspaces
-- Export review outputs and redline-ready artifacts for downstream legal review
+---
 
-## System Overview
+## Table of contents
 
-### Frontend
+- [Features](#features)
+- [How a contract is analysed](#how-a-contract-is-analysed)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Quick start (local)](#quick-start-local)
+- [Configuration](#configuration)
+- [Testing](#testing)
+- [Deployment](#deployment)
+- [Project structure](#project-structure)
+- [Limitations](#limitations)
 
-- React
-- Vite
-- Tailwind CSS
-- Zustand
-- Axios
+---
 
-### Backend
+## Features
 
-- FastAPI
-- SQLAlchemy
-- Alembic
-- Celery
-- PostgreSQL
-- Redis
+- **Contract upload and processing.** PDFs are stored in object storage and analysed asynchronously by a background worker.
+- **Clause-level review.** Each clause gets a label, a risk indicator and supporting notes.
+- **Risk scoring.** A gradient-boosted model (XGBoost) scores each clause, and high-priority items are surfaced first.
+- **Playbook checks.** Your own rules (for example, "liability cap must be at least 12 months of fees") are evaluated against each clause.
+- **Benchmark comparison.** Clause language is compared against benchmark clauses stored in Qdrant.
+- **Reports.** Structured review reports with executive summary, negotiation history and comments.
+- **Collaboration.** Clause comments, negotiation rounds, sharing links and an audit log.
+- **Exports.** Review outputs and redline-ready revised drafts.
+- **Analytics and billing.** A usage dashboard, and Stripe checkout with webhook handling.
 
-### ML and Retrieval
+## How a contract is analysed
 
-- DistilBERT / contract-domain BERT checkpoints for clause classification
-- XGBoost risk scoring
-- Sentence-transformer embeddings
-- Qdrant vector search
-- LangGraph-based orchestration
+Each upload becomes a background job. The job runs a LangGraph pipeline of eight nodes, each adding to a shared state object.
 
-### Storage and Hosting
-
-- Cloudflare R2 for object storage
-- Render for API and worker hosting
-- Supabase PostgreSQL
-- Upstash Redis
-- Vercel for frontend hosting
-
-## Core Features
-
-- Authentication with JWT-based session flow
-- Contract upload, parsing, and asynchronous processing
-- Clause-level review with labels, risk indicators, and supporting notes
-- Report pages with negotiation history, comments, and sharing controls
-- Analytics dashboard for usage and model activity
-- Demo account seeding for fast product walkthroughs
-- Health and readiness endpoints for hosted environments
-
-## Repository Structure
-
-```text
-contract-review/
-├── backend/
-│   ├── app/
-│   ├── alembic/
-│   ├── scripts/
-│   └── tests/
-├── frontend/
-│   ├── public/
-│   └── src/
-├── render.yaml
-├── DEPLOYMENT.md
-└── README.md
+```mermaid
+flowchart LR
+    U[Upload PDF] --> Q[(Object storage)]
+    Q --> W{{Celery worker}}
+    W --> I[1 · Ingestion<br/>extract text and pages]
+    I --> C[2 · Classification<br/>label each clause]
+    C --> R[3 · Risk scoring<br/>XGBoost]
+    R --> P[4 · Playbook review<br/>your rules]
+    P --> M[5 · Market comparison<br/>benchmark clauses]
+    M --> S[6 · Reasoning<br/>explain each finding]
+    S --> V[7 · Validation<br/>check consistency]
+    V --> RP[8 · Reporter<br/>build the report]
+    RP --> DB[(PostgreSQL)]
 ```
 
-## Local Development
+The graph is defined in `backend/app/agents/graph.py`. Each node is a separate module in `backend/app/agents/nodes/`.
 
-### 1. Backend
+**Reasoning providers.** The reasoning step can run in three modes, chosen with `REASONING_PROVIDER`:
 
-```powershell
+| Mode | What it does |
+|---|---|
+| `offline` (default) | Deterministic templates. No external calls, so it works without keys. |
+| `openai` | Uses an OpenAI model for explanations, when `OPENAI_API_KEY` is set. |
+| `ollama` | Uses a local Ollama model. |
+
+## Architecture
+
+```mermaid
+flowchart TB
+    subgraph Client
+        FE[React app<br/>Vite · Tailwind · Zustand]
+    end
+
+    subgraph API [FastAPI backend]
+        AUTH[Auth · JWT]
+        CON[Contracts]
+        REP[Reports]
+        PB[Playbook]
+        AN[Analytics]
+        PAY[Payments · Stripe]
+        HEALTH[Health checks]
+    end
+
+    subgraph Workers
+        CEL[Celery worker<br/>analysis and monitoring tasks]
+    end
+
+    subgraph Data
+        PG[(PostgreSQL)]
+        RD[(Redis<br/>broker and results)]
+        QD[(Qdrant<br/>benchmark vectors)]
+        R2[(Object storage<br/>Cloudflare R2)]
+    end
+
+    FE -->|JSON over HTTPS| API
+    API --> PG
+    API --> R2
+    API -->|enqueue| RD --> CEL
+    CEL --> PG
+    CEL --> R2
+    CEL --> QD
+    PAY -.->|webhooks| API
+```
+
+The frontend's routes and API clients are in `frontend/src/pages/` and `frontend/src/api/`. Database schema changes are managed with Alembic (`backend/alembic/versions/`).
+
+## Tech stack
+
+**Frontend:** React 19, Vite, Tailwind CSS, Zustand, React Router, Axios
+
+**Backend:** FastAPI, SQLAlchemy 2, Alembic, Celery, Redis, PostgreSQL
+
+**Machine learning and retrieval:**
+- Clause classification with a contract-domain BERT-style tokenizer and model, falling back to keyword heuristics when no trained weights are present
+- XGBoost for risk scoring
+- Sentence-transformer embeddings and Qdrant vector search over benchmark clauses
+- LangGraph for orchestrating the analysis pipeline
+
+**Hosting:** Render (API and worker), Supabase PostgreSQL, Upstash Redis, Cloudflare R2, Vercel (frontend)
+
+## Quick start (local)
+
+The fastest way to run all services is Docker Compose. It starts PostgreSQL 15, Redis 7 and Qdrant:
+
+```bash
+docker compose up -d
+```
+
+**Backend**
+
+```bash
 cd backend
 python -m venv .venv
-.venv\Scripts\activate
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env
+cp .env.example .env             # fill in the values described below
 alembic upgrade head
-uvicorn main:app --reload
+uvicorn main:app --reload        # http://127.0.0.1:8000
 ```
 
-Backend runs on `http://127.0.0.1:8000`.
+**Worker** (in a second terminal, with the same virtual environment)
 
-### 2. Worker
-
-```powershell
+```bash
 cd backend
-.venv\Scripts\activate
 celery -A app.celery worker --loglevel=info
 ```
 
-### 3. Frontend
+**Frontend**
 
-```powershell
+```bash
 cd frontend
 npm install
-npm run dev
+npm run dev                      # http://localhost:5173
 ```
 
-Frontend runs on `http://localhost:5173`.
+**Optional: demo data.** `python scripts/seed_demo_account.py` creates a demo account and a sample workspace. Its login email and password come from the `DEMO_EMAIL` and `DEMO_PASSWORD` settings.
 
-## Environment Variables
+**Optional: benchmark data.** `python scripts/seed_qdrant_benchmarks.py <seed-file> --recreate` loads benchmark clauses into Qdrant. `scripts/inspect_qdrant_collection.py` checks the result with a sample query.
 
-### Backend
+## Configuration
 
-```env
-DATABASE_URL=postgresql://...
-REDIS_URL=redis://...
-QDRANT_URL=https://your-qdrant-cluster
-QDRANT_API_KEY=...
-R2_ACCOUNT_ID=...
-R2_ACCESS_KEY_ID=...
-R2_SECRET_ACCESS_KEY=...
-R2_BUCKET_NAME=contract-uploads
-JWT_SECRET=your-secure-secret
-FRONTEND_URL=http://localhost:5173
-ENVIRONMENT=development
-REASONING_PROVIDER=offline
-```
+**Backend** (`backend/.env`)
 
-Optional:
+| Variable | Purpose |
+|---|---|
+| `DATABASE_URL` | PostgreSQL connection string |
+| `REDIS_URL` | Redis, used by Celery |
+| `QDRANT_URL`, `QDRANT_API_KEY` | Vector store for benchmarks |
+| `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET_NAME` | Object storage for uploads |
+| `JWT_SECRET` | Signs session tokens. Use a long random value. |
+| `FRONTEND_URL` | Allowed origin for CORS |
+| `ENVIRONMENT` | `development` or `production` |
+| `REASONING_PROVIDER` | `offline` (default), `openai` or `ollama` |
+| `OPENAI_API_KEY`, `OLLAMA_BASE_URL`, `OLLAMA_MODEL` | Optional, for those providers |
 
-```env
-OPENAI_API_KEY=
-OLLAMA_BASE_URL=
-OLLAMA_MODEL=
-CELERY_BROKER_URL=
-CELERY_RESULT_BACKEND=
-```
+**Frontend** (`frontend/.env`)
 
-### Frontend
-
-```env
-VITE_API_URL=http://127.0.0.1:8000
-```
-
-The frontend also accepts:
-
-```env
-VITE_API_BASE_URL=http://127.0.0.1:8000/api
-```
-
-## Database and Seeding
-
-Run migrations:
-
-```powershell
-cd backend
-alembic upgrade head
-```
-
-Seed the demo account and sample workspace:
-
-```powershell
-cd backend
-python scripts\seed_demo_account.py
-```
-
-Demo credentials:
-
-- `demo@contractai.in`
-- `demo1234`
-
-## Benchmark Seeding
-
-To seed Qdrant with benchmark clause data:
-
-```powershell
-cd backend
-python scripts\seed_qdrant_benchmarks.py ml_training\data\processed\benchmark_seed_cuad.json --recreate
-```
-
-Optional verification:
-
-```powershell
-cd backend
-python scripts\inspect_qdrant_collection.py --sample-query "liability shall not exceed fees paid in the prior 12 months" --clause-type "Cap On Liability"
-```
-
-## Health Endpoints
-
-- `/health`
-- `/health/live`
-- `/health/ready`
-- `/health/runtime`
-
-These endpoints support local diagnostics, hosted health checks, and worker/runtime verification.
-
-## Deployment
-
-The repository includes a free-tier deployment path:
-
-- Render for the FastAPI API and Celery worker
-- Supabase for PostgreSQL
-- Upstash for Redis
-- Qdrant Cloud for vector search
-- Cloudflare R2 for object storage
-- Vercel for the frontend
-
-Infrastructure configuration is provided in `render.yaml`.
-
-For full deployment steps, see `DEPLOYMENT.md`.
+| Variable | Purpose |
+|---|---|
+| `VITE_API_URL` | Backend base URL, e.g. `http://127.0.0.1:8000` |
 
 ## Testing
 
-Backend tests:
-
-```powershell
+```bash
 cd backend
-.venv\Scripts\python -m pytest tests -q
+pytest tests -q
 ```
 
-## Model Assets
+The suite covers authentication and profiles, health endpoints, analytics, audit logging, playbooks, launch features, and sharing and negotiation rounds. The same command runs in GitHub Actions on every change to `backend/` (see `.github/workflows/backend-ci.yml`).
 
-The backend is configured to load local model artifacts for:
+## Deployment
 
-- clause classification
-- risk scoring
-- benchmark retrieval support
+`render.yaml` defines the backend as a Render web service. It installs dependencies, runs `alembic upgrade head` and starts Uvicorn, with a health check on `/health`. `DEPLOYMENT.md` covers the full free-tier setup for the hosted services.
 
-Model paths are resolved through backend configuration and can be overridden with environment variables where needed.
+## Project structure
 
-## Notes
+```text
+Clause/
+├── backend/
+│   ├── app/
+│   │   ├── agents/          # LangGraph graph and the eight analysis nodes
+│   │   ├── ml/              # classifier, risk scorer, embeddings, feature extraction
+│   │   ├── models/          # SQLAlchemy models
+│   │   ├── routers/         # API routes
+│   │   ├── services/        # business logic and integrations
+│   │   └── tasks/           # Celery tasks
+│   ├── alembic/             # database migrations
+│   ├── scripts/             # seeding and inspection scripts
+│   └── tests/
+├── frontend/
+│   └── src/
+│       ├── api/             # typed API clients
+│       ├── pages/           # application screens
+│       ├── store/           # Zustand state
+│       └── components/
+├── docker-compose.yml       # PostgreSQL, Redis and Qdrant for local development
+├── render.yaml              # Render deployment blueprint
+└── DEPLOYMENT.md
+```
 
-- When hosted on Render free tier, the backend may take a short time to respond after inactivity.
-- If R2 is not configured, the application falls back to local disk storage for development use.
-- Production mode requires a secure `JWT_SECRET` and a valid deployed `FRONTEND_URL`.
+## Limitations
+
+- **Trained classifier weights are not included in this repository.** Without them, the classifier uses keyword-based heuristics. The labels are less reliable than with the trained model, and this is the first thing to check if classifications look wrong.
+- **This is a decision-support tool, not legal advice.** Every finding should be reviewed by a qualified lawyer before it's relied on.
+- **Benchmark coverage is limited** to the clause types in the seed data.
+- The reasoning step is deterministic by default, so its explanations are templated unless an OpenAI or Ollama provider is configured.
