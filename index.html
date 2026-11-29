@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clause · Walkthrough (recorded run)</title>
+<style>
+  :root { --bg:#f5f9fc; --fg:#1f2d3d; --muted:#5f6f80; --accent:#3f7ea3; --card:#ffffff; --line:#dbe6ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1820; --fg:#e8f0f6; --muted:#9db0bf; --accent:#7fb6d6; --card:#16222c; --line:#263846; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 2.2rem; margin: 8px 0 6px; }
+  h2 { font-size: 1.2rem; margin: 0 0 6px; color: var(--accent); }
+  .banner { display:inline-block; padding:4px 10px; border:1px solid var(--accent); color:var(--accent); border-radius:999px; font-size:.78rem; letter-spacing:.05em; text-transform:uppercase; }
+  .lede { color: var(--muted); max-width: 680px; }
+  .step { background: var(--card); border:1px solid var(--line); border-radius: 14px; padding: 20px; margin: 28px 0; }
+  .step img { width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--line); margin-top: 14px; }
+  .step p { margin: 6px 0 0; color: var(--muted); }
+  .facts { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap:12px; margin: 16px 0 0; }
+  .fact { background: var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .fact b { display:block; font-size:1.4rem; }
+  .fact span { color: var(--muted); font-size:.9rem; }
+  footer { margin-top: 48px; font-size:.88rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <span class="banner">Recorded run</span>
+  <h1>Clause</h1>
+  <p class="lede">Clause turns a contract PDF into a negotiation workspace: each clause is classified, scored for risk, and explained in plain language, with founder-facing next steps. This walkthrough shows one real run on a sample contract. It is not a live service.</p>
+
+  <div class="facts">
+    <div class="fact"><b>11</b><span>clauses analysed</span></div>
+    <div class="fact"><b>13%</b><span>overall risk score</span></div>
+    <div class="fact"><b>0</b><span>high-risk clauses</span></div>
+    <div class="fact"><b>1</b><span>medium-risk clause</span></div>
+  </div>
+
+  <section class="step">
+    <h2>1 · Landing page</h2>
+    <p>The product page, with sign-in and a demo entry point.</p>
+    <img src="img/01-landing.png" alt="Clause landing page">
+  </section>
+
+  <section class="step">
+    <h2>2 · Upload a contract</h2>
+    <p>The sample contract, <code>smoke_contract.pdf</code>, is dropped into the upload form and sent to the analysis pipeline.</p>
+    <img src="img/02-upload.png" alt="Upload page with smoke_contract.pdf selected">
+  </section>
+
+  <section class="step">
+    <h2>3 · Report summary</h2>
+    <p>The overall risk score (13%) and the negotiation workspace. Eleven clauses are unresolved, since no edits have been made yet.</p>
+    <img src="img/03-report-summary.png" alt="Contract report with overall risk score and negotiation workspace summary">
+  </section>
+
+  <section class="step">
+    <h2>4 · Executive summary</h2>
+    <p>Clause counts by risk level and the most frequent clause types, such as Fees / Payment and Termination For Convenience.</p>
+    <img src="img/04-executive-summary.png" alt="Executive summary with clause counts and frequent clause types">
+  </section>
+
+  <section class="step">
+    <h2>5 · Top negotiation priorities</h2>
+    <p>The clauses that most need attention, each with a plain-language risk explanation and a founder ask. The highest is Anti-Assignment at 49%.</p>
+    <img src="img/05-negotiation-priorities.png" alt="Top negotiation priorities list with risk percentages and founder asks">
+  </section>
+
+  <section class="step">
+    <h2>6 · Clause analysis</h2>
+    <p>All eleven clauses with their risk percentages, from Preamble / Parties to Notices.</p>
+    <img src="img/06-clause-analysis.png" alt="List of all analysed clauses with risk percentages">
+  </section>
+
+  <footer>
+    Recorded from one local run of Clause on <code>smoke_contract.pdf</code>. The app runs on a local stack (PostgreSQL, Redis, Qdrant), so the walkthrough shows that run rather than a hosted service. Source and setup are in the repository README.
+  </footer>
+</main>
+</body>
+</html>
