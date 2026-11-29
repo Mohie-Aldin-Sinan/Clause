@@ -2,6 +2,8 @@
 
 **A contract review and negotiation workspace for startups and small businesses.**
 
+[Walkthrough with screenshots and sample outputs](https://mohie-aldin-sinan.github.io/Clause/) · recorded run on a sample contract, not a live service
+
 Clause reads a contract PDF, splits it into clauses, labels each one (liability, IP, privacy, termination and more), scores its risk, checks it against your own playbook rules and benchmark language, and produces a structured review report. Teams can then comment on clauses, run negotiation rounds, share the workspace and export redline-ready drafts.
 
 ---
