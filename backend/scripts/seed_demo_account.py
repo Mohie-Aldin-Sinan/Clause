@@ -21,8 +21,9 @@ def ensure_demo_user(db):
         user.company_name = settings.DEMO_COMPANY_NAME
         user.plan = PlanType.founder
         user.is_active = True
-        if not user.hashed_password:
-            user.hashed_password = get_password_hash(settings.DEMO_PASSWORD)
+        # Always sync the password from settings, so changing DEMO_PASSWORD
+        # and re-running the seed actually updates the login.
+        user.hashed_password = get_password_hash(settings.DEMO_PASSWORD)
         db.commit()
         db.refresh(user)
         return user
